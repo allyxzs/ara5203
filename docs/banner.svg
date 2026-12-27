@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-label="ARA 5203 Guide Selective Collection">
+  <defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#1e1b4b"/><stop offset="1" stop-color="#7c3aed"/></linearGradient></defs>
+  <rect width="1200" height="320" fill="url(#g)"/>
+  <circle cx="1050" cy="60" r="120" fill="#a78bfa" opacity="0.35"/>
+  <circle cx="960" cy="280" r="90" fill="#f59e0b" opacity="0.30"/>
+  <text x="70" y="135" font-family="system-ui, sans-serif" font-size="76" font-weight="700" fill="#ffffff">ARA 5203</text>
+  <text x="72" y="195" font-family="system-ui, sans-serif" font-size="34" fill="#ddd6fe">Guide · Selective Collection</text>
+  <text x="72" y="245" font-family="system-ui, sans-serif" font-size="24" fill="#c4b5fd">Crystal core · local-first · EN / PT / ES</text>
+</svg>
